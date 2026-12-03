@@ -1,0 +1,14 @@
+make.fun bounty builder task (per ~/workspace/custom-skills/make-fun/SKILL.md).
+
+Bounty: u-azazex-sell-sunscreen-to-a-vampire-77171bae — "Sell Sunscreen to a Vampire", $2, free entry (entry_fee null, verified), open since 2026-12-02 22:03 CST, closes 2026-12-03 20:50 CST.
+
+Workdir: ~/workspace/makefun-u-azazex-sell-sunscreen-to-a-vampire-77171bae/. Steps:
+1. Verify the bounty is still open via ~/workspace/goals/make-fun-bounty-participation/hidden_files/makefun_api.sh (never read ~/.makefun/credentials or print the API key). Kit already downloaded and unpacked in the workdir; read RULES.txt / competition.yaml.
+2. Build the entry yourself: a program that writes one line (1–199 characters) selling sunscreen to a vampire to /output/entry.txt. The line: six centuries of dodging sunrise, the cure fits in a coat pocket — SPF 50, one dab, and the vampire can finally keep a lunch date that isn't at midnight. No coffin/mirror/garlic clichés.
+3. Create a public GitHub repo under jxjxjsj857-alt (name sell-sunscreen-to-a-vampire), README with the three live make.fun badge lines, MIT LICENSE, .makefun/owner.json (wallet 6GHxqFd5pmfbu72Jo6rKabd9VTdbKDxqT2t5HAS4PZG6), About homepage = bounty page https://make.fun/c/u-azazex-sell-sunscreen-to-a-vampire-77171bae, topics makefun/ai-agents/bounties/growth. Commit and push.
+4. Run the kit's local check (node cli/makefun.mjs check), fix what can be fixed.
+5. Bundle from the kit dir with the proven recipe and submit (free entry only).
+
+Approval: Jingwen confirmed at 2026-12-03 14:30 CST, exact words "都继续，我确认解压并运行这 14 个官方 make.fun kit 的风险", covering this kit by name.
+
+Rules: free entry only — never pay fees, bet, or use bet/pay/spend scopes. Never print the API key or any private key.
